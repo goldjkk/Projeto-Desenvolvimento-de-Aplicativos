@@ -1,42 +1,35 @@
-import React from 'react';
-import { NavigationContainer } from '@react-navigation/native';
-import { createBottomTabNavigator } from '@react-navigation/bottom-tabs';
-import { Ionicons } from '@expo/vector-icons';
+import { StyleSheet, Text, View } from 'react-native';
 
-import Inicio from './telas/Inicio';
-import Categoria from './telas/Categoria';
-import Cronometro from './telas/Cronometro';
-import Estatisticas from './telas/Estatisticas';
-import Configuracoes from './telas/Configuracoes';
+// You can import supported modules from npm
+import { Card } from 'react-native-paper';
 
-const Abas = createBottomTabNavigator();
+// or any files within the Snack
+import AssetExample from './components/AssetExample';
 
 export default function App() {
   return (
-    <NavigationContainer>
-      <Abas.Navigator
-        screenOptions={({ route }) => ({
-          headerShown: false,
-          tabBarActiveTintColor: '#4CAF50',
-          tabBarInactiveTintColor: '#aaa',
-          tabBarStyle: { backgroundColor: '#111' },
-          tabBarIcon: ({ color, size }) => {
-            let icone;
-            if (route.name === 'Início') icone = 'home';
-            else if (route.name === 'Categorias') icone = 'book';
-            else if (route.name === 'Cronômetro') icone = 'timer';
-            else if (route.name === 'Estatísticas') icone = 'bar-chart';
-            else if (route.name === 'Configurações') icone = 'settings';
-            return <Ionicons name={icone} size={size} color={color} />;
-          },
-        })}
-      >
-        <Abas.Screen name="Início" component={Inicio} />
-        <Abas.Screen name="Categorias" component={Categoria} />
-        <Abas.Screen name="Cronômetro" component={Cronometro} />
-        <Abas.Screen name="Estatísticas" component={Estatisticas} />
-        <Abas.Screen name="Configurações" component={Configuracoes} />
-      </Abas.Navigator>
-    </NavigationContainer>
+    <View style={styles.container}>
+      <Text style={styles.paragraph}>
+        Change code in the editor and watch it change on your phone! Save to get a shareable url.
+      </Text>
+      <Card>
+        <AssetExample />
+      </Card>
+    </View>
   );
 }
+
+const styles = StyleSheet.create({
+  container: {
+    flex: 1,
+    justifyContent: 'center',
+    backgroundColor: '#ecf0f1',
+    padding: 8,
+  },
+  paragraph: {
+    margin: 24,
+    fontSize: 18,
+    fontWeight: 'bold',
+    textAlign: 'center',
+  },
+});
