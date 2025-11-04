@@ -1,8 +1,8 @@
-Gerenciador de Estudos
+#Gerenciador de Estudos
 
-Aplicativo mobile (React Native + Expo) para organizar estudos por categorias, cronometrar sessões e visualizar estatísticas por dia da semana, com persistência local (AsyncStorage) e feedback háptico (Haptics).
+#Aplicativo mobile (React Native + Expo) para organizar estudos por categorias, cronometrar sessões e visualizar estatísticas por dia da semana, com persistência local (AsyncStorage) e feedback háptico (Haptics).
 
-🧭 Visão Geral
+#🧭 Visão Geral
 
 5 telas: Início, Categorias, Cronômetro, Estatísticas, Configurações
 
@@ -14,7 +14,7 @@ Atuador do dispositivo com expo-haptics
 
 Navegação por abas (Bottom Tabs – React Navigation)
 
-🛠️ Tecnologias
+#🛠️ Tecnologias
 
 Expo / React Native
 
@@ -28,7 +28,7 @@ Gráficos: react-native-chart-kit + react-native-svg
 
 Suporte: react-native-screens, react-native-safe-area-context, @expo/vector-icons, @react-native-picker/picker, react-native-paper
 
-⚙️ Funcionalidades
+#⚙️ Funcionalidades
 
 Categorias: criar/selecionar categoria ativa (dados persistidos)
 
@@ -40,12 +40,12 @@ Início: boas-vindas e tempo total estudado
 
 Configurações: nome do usuário e opção de zerar dados
 
-🎥 Demonstração
+#🎥 Demonstração
 
 (Coloque o arquivo demo.gif na raiz do repositório)
 
 
-🚀 Instalação e Execução
+#🚀 Instalação e Execução
 
 Pré-requisitos: Node.js LTS e app Expo Go (ou emulador Android/iOS).
 
@@ -59,7 +59,7 @@ Abrir no Expo Go (QR code) ou no emulador.
 
 Dica (opcional – Android): para gravar um vídeo da tela e depois gerar GIF, use adb shell screenrecord /sdcard/demo.mp4 e depois adb pull /sdcard/demo.mp4 .
 
-📁 Estrutura do Projeto
+#📁 Estrutura do Projeto
 
 projeto-final-dev/
 • App.js
@@ -74,7 +74,7 @@ projeto-final-dev/
 • README.md
 • package.json
 
-🔀 Navegação & Fluxo entre Telas
+#🔀 Navegação & Fluxo entre Telas
 
 App.js configura NavigationContainer e createBottomTabNavigator.
 
@@ -86,7 +86,7 @@ Estatísticas: consolida dados salvos (total e por dia da semana).
 
 Configurações: define nome do usuário e permite limpar dados.
 
-🧩 Modelo de Dados (AsyncStorage)
+#🧩 Modelo de Dados (AsyncStorage)
 
 Chaves principais:
 
@@ -103,7 +103,7 @@ nomeUsuario = "Aluno(a)"
 
 Observação: o app cria a base padrão com a categoria Geral caso ainda não exista.
 
-🧪 Guia Rápido das Telas
+#🧪 Guia Rápido das Telas
 
 Início: imagem, saudação por nomeUsuario e tempo total somado.
 
@@ -115,7 +115,7 @@ Estatísticas: usa react-native-chart-kit para exibir valores por dia e totais.
 
 Configurações: edição do nome e opção de limpar dados.
 
-🔧 Troubleshooting
+#🔧 Troubleshooting
 
 Tela branca / Metro travado: pare o processo, limpe cache com expo start -c e rode novamente.
 
@@ -125,11 +125,11 @@ GIF não carrega no README: confirme o caminho ./demo.gif e a extensão correta.
 
 Erro de dependência: rode npm install novamente; se necessário, apague node_modules e reinstale.
 
-📌 Conclusão
+#📌 Conclusão
 
 O aplicativo cumpre os requisitos: múltiplas telas, navegação por abas, armazenamento local (AsyncStorage), uso de atuador (Haptics) e fluxo funcional para gerenciamento de estudos.
 
-💡 Aprendizados
+#💡 Aprendizados
 
 Organização de rotas com React Navigation (Bottom Tabs)
 
@@ -139,7 +139,7 @@ Uso de atuadores do dispositivo (expo-haptics)
 
 Exibição de métricas e gráficos no React Native
 
-🗺️ Próximos Passos
+#🗺️ Próximos Passos
 
 Histórico detalhado de sessões e filtros por período
 
@@ -149,10 +149,10 @@ Exportação de dados (CSV/JSON)
 
 Tema claro/escuro e pequenos ajustes de UX
 
-👤 Desenvolvedor
+#👤 Desenvolvedor
 
 Seu Nome — LinkedIn / E-mail (opcional)
 
-📝 Licença
+#📝 Licença
 
 Projeto acadêmico. Uso livre para fins de estudo.
