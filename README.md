@@ -95,7 +95,7 @@ projeto-final-dev/
 - **Erro de dependência:** rode `npm install`; se necessário, apague `node_modules` e reinstale.
 
 ## 📌 Conclusão
-O aplicativo cumpre os requisitos: múltiplas telas, navegação por abas, armazenamento local (AsyncStorage), uso de atuador (Haptics) e fluxo funcional para gerenciamento de estudos.
+- O aplicativo cumpre os requisitos: múltiplas telas, navegação por abas, armazenamento local (AsyncStorage), uso de atuador (Haptics) e fluxo funcional para gerenciamento de estudos.
 
 ## 💡 Aprendizados
 - Organização de rotas com React Navigation (Bottom Tabs).  
