@@ -25,7 +25,6 @@ Aplicativo mobile (React Native + Expo) para organizar estudos por **categorias*
 - **Configurações:** nome do usuário e opção de zerar dados
 
 ## 🎥 Demonstração
-(Coloque o arquivo `demo.gif` na raiz do repositório)  
 ![Demonstração do App](./demo.gif)
 
 ## 🚀 Instalação e Execução
