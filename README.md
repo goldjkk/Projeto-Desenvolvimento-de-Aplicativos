@@ -40,7 +40,7 @@ Aplicativo mobile (React Native + Expo) para organizar estudos por **categorias*
 3. Abrir no **Expo Go** (QR code) ou no emulador.  
 
 ## 📁 Estrutura do Projeto
-projeto-final-dev/
+- projeto-final-dev/
   App.js
   armazenamento.js
   telas/
