@@ -78,7 +78,6 @@ Aplicativo mobile (React Native + Expo) para organizar estudos por **categorias*
   "nomeUsuario": "Aluno(a)"
 }
 
-> Observação: o app cria a base padrão com a categoria **Geral** caso ainda não exista.
 
 ## 🧪 Guia Rápido das Telas 
 - **Início:** imagem, saudação por `nomeUsuario` e tempo total somado.  
@@ -109,4 +108,4 @@ Aplicativo mobile (React Native + Expo) para organizar estudos por **categorias*
 - Tema claro/escuro e pequenos ajustes de UX.
 
 ## 👤 Desenvolvedor
-Matheus Concon de Oliveira
+- Matheus Concon de Oliveira
